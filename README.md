@@ -46,7 +46,7 @@ I focus on using **Python** and **AI/ML** to build intelligent, scalable, and im
 ---
 
 ###  Personal Philosophy
-> “Artificial Intelligence will not replace humans but humans who use AI will replace those who don’t.”  
+> “I'm not free cause I can think free”  
 > — *Al Amin Chowdhury*
 
 ---
