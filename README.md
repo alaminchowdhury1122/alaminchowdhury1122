@@ -1,6 +1,6 @@
 # Hi, I'm Al Amin Chowdhury
 
-###  AI & ML Learner | Python Developer | Linux Enthusiast and Customizer  
+###  AI & ML Learner | Python Developer | Linux Enthusiast
 
 ---
 
@@ -47,7 +47,7 @@ I focus on using **Python** and **AI/ML** to build intelligent, scalable, and im
 
 ###  Personal Philosophy
 > “I'm not free cause I can think free”  
-> — *Al Amin Chowdhury*
+>    *Al Amin Chowdhury*
 
 ---
 
