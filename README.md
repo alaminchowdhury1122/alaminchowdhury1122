@@ -10,8 +10,7 @@ I focus on using **Python** and **AI/ML** to build intelligent, scalable, and im
 
 - Currently expanding my knowledge in **Python**, **Machine Learning**, **Deep Learning**, and **Mathematical Modeling**  
 -  Open to collaborating on **real-world AI/ML projects** and **Python automation tools**  
--  Passionate about **Linux customization**, performance tuning, and system optimization  
--  Fun fact: I enjoy exploring **Linux distros** and researching **global politics**  
+-  Passionate about  ** Exploering**, **Linux customization**, performance tuning, and system optimization   
 
 ---
 
